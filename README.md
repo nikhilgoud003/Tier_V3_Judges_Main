@@ -2,7 +2,7 @@
 
 Config-driven **4-tier early-exit cascade** (Tier0 strong keys → Tier1 blocks → Tier2 FAISS/rapidfuzz → Tier3 LLM). First closed entity type: **judges**.
 
-Professor write-up: [`PROJECT.md`](PROJECT.md). Firms / parties / counsel are out of scope; see [`docs/FUTURE_WORK_FIRMS_NOTES.md`](docs/FUTURE_WORK_FIRMS_NOTES.md).
+ write-up: [`PROJECT.md`](PROJECT.md). Firms / parties / counsel are out of scope; see [`docs/FUTURE_WORK_FIRMS_NOTES.md`](docs/FUTURE_WORK_FIRMS_NOTES.md).
 
 ## Status (2026-08-13)
 
