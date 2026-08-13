@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local secrets
+*.pem
+credentials.json
+.env.*
+
+# Local Tentris datastores (reload from data/runs/judges_pilot_recall_fix/rdf/judges.ttl)
+data/tentris_*/
+data/tentris_local/

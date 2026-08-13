@@ -1,0 +1,136 @@
+{
+  "run_dir": "/Users/nikhilgoudyeminedi/Desktop/SCALES/nikhil_test/Tier_V3/data/runs/judges_pilot_recall_fix",
+  "gold_sel": "/Users/nikhilgoudyeminedi/Desktop/SCALES/nikhil_test/Tier_V3/data/gold/SEL_pilot1000.jsonl",
+  "gold_jel_rows": 547,
+  "gold_approved": true,
+  "gold_source": "research_dev header/parties (Bug-1 fix)",
+  "alignment": {
+    "n_gold_rows": 1168,
+    "n_v3_mention_keys": 2086,
+    "n_aligned": 1157,
+    "n_aligned_exact": 1114,
+    "n_aligned_align_norm": 43,
+    "n_aligned_soft": 0,
+    "n_gold_unmatched": 11,
+    "gold_coverage_pct": 99.06,
+    "align_how": {
+      "exact": 1114,
+      "align_norm": 43
+    },
+    "unmatched_by_source": {
+      "header:referred_judges": 3,
+      "header:judge": 5,
+      "parties:judge": 3
+    },
+    "unmatched_examples": [
+      {
+        "ucid": "cand;;3:17-cv-04246",
+        "name": "laurel beeler settlement",
+        "raw": "Laurel Beeler (Settlement",
+        "SJID": "SJ000062",
+        "source": "header:referred_judges"
+      },
+      {
+        "ucid": "gand;;1:16-cv-02762",
+        "name": "leigh martin may",
+        "raw": "Leigh Martin May",
+        "SJID": "SJ000148",
+        "source": "header:judge"
+      },
+      {
+        "ucid": "gand;;1:17-cv-00485",
+        "name": "leigh martin may",
+        "raw": "Leigh Martin May",
+        "SJID": "SJ000148",
+        "source": "header:judge"
+      },
+      {
+        "ucid": "gand;;1:17-cv-01384",
+        "name": "leigh martin may",
+        "raw": "Leigh Martin May",
+        "SJID": "SJ000148",
+        "source": "header:judge"
+      },
+      {
+        "ucid": "ilnd;;1:11-cv-06921",
+        "name": "amy j st eve",
+        "raw": "Amy J. St. Eve",
+        "SJID": "SJ000198",
+        "source": "header:judge"
+      },
+      {
+        "ucid": "ilnd;;1:14-cv-07596",
+        "name": "amy j st eve",
+        "raw": "Amy J. St. Eve",
+        "SJID": "SJ000198",
+        "source": "header:judge"
+      },
+      {
+        "ucid": "nmd;;2:16-cr-00324",
+        "name": "sr robert c brack",
+        "raw": "Sr. Robert C. Brack",
+        "SJID": "SJ000328",
+        "source": "parties:judge"
+      },
+      {
+        "ucid": "nyed;;2:16-cv-00065",
+        "name": "a kathleen tomlinson",
+        "raw": "A. Kathleen Tomlinson",
+        "SJID": "SJ000351",
+        "source": "header:referred_judges"
+      },
+      {
+        "ucid": "nyed;;2:16-cv-05000",
+        "name": "a kathleen tomlinson",
+        "raw": "A. Kathleen Tomlinson",
+        "SJID": "SJ000351",
+        "source": "header:referred_judges"
+      },
+      {
+        "ucid": "txnd;;3:16-cr-00207",
+        "name": "none unassigned vjdistrict",
+        "raw": "none Unassigned VJDistrict",
+        "SJID": "SJ000483",
+        "source": "parties:judge"
+      },
+      {
+        "ucid": "vaed;;1:16-cr-00096",
+        "name": "gerald bruce lee",
+        "raw": "Gerald Bruce Lee",
+        "SJID": "SJ000521",
+        "source": "parties:judge"
+      }
+    ]
+  },
+  "pairwise": {
+    "n_gold_pairs": 17886,
+    "n_pred_pairs": 17885,
+    "tp": 17885,
+    "fp_raw": 0,
+    "fp_fjc_excused": 0,
+    "fp_counted_after_fjc_policy": 0,
+    "fn": 1,
+    "precision_raw": 1.0,
+    "precision_fjc_adjusted": 1.0,
+    "recall": 0.9999,
+    "f1_raw": 1.0,
+    "f1_fjc_adjusted": 1.0,
+    "fjc_excused_examples": [],
+    "fn_examples": [
+      {
+        "a": "lawd;;2:16-cv-00898||robert g james",
+        "b": "nmd;;2:16-cr-01903||robert g james"
+      }
+    ],
+    "fp_examples": []
+  },
+  "b3_shared_universe": {
+    "precision": 1.0,
+    "recall": 0.9991,
+    "f1": 0.9996,
+    "n_mentions": 1157
+  },
+  "policy": {
+    "fjc_vs_gold": "FP pairs where both mentions share a V3 FJC NID are excused (V3 FJC-anchored merge treated as more likely correct than gold split)."
+  }
+}

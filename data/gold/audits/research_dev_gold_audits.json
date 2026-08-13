@@ -1,0 +1,28 @@
+{
+  "gold": {
+    "SEL": 1168,
+    "JEL": 547
+  },
+  "bug1": {
+    "SEL": 1168,
+    "JEL": 547,
+    "bug1_sample_drop_rate_pct": 0.0,
+    "bug1_sample": "0/4",
+    "bug1_full_drop_rate_pct": 0.0,
+    "bug1_full": "0/148",
+    "bug1_n_recovered": 148,
+    "bug1_remaining_drops": [],
+    "named_recovers": {
+      "percy anderson": true,
+      "michael north": true,
+      "keith starrett": true
+    },
+    "bug2_genuine_false_merges": 0,
+    "bug2_list": []
+  },
+  "bug2": {
+    "n": 0,
+    "candidates": []
+  },
+  "note": "Audit collector matches research_dev: list elements not comma-split (preserves Jr)."
+}

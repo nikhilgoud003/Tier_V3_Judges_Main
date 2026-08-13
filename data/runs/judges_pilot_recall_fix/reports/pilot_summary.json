@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "n_mentions": 11544,
+    "n_quarantined": 0,
+    "n_entities_cascade": 896,
+    "n_entities": 896,
+    "tier0": {
+      "rules_fired": {
+        "fjc_nid_join": 7120,
+        "exact_normalized_name_same_ucid": 3097,
+        "exact_normalized_name_same_court": 383,
+        "ucid_prefix_span": 1,
+        "ucid_truncated_span": 6
+      },
+      "merges": 10607,
+      "fjc_skipped": false,
+      "fjc_link": {
+        "linked_court_unique": 4011,
+        "linked_global_unique": 86,
+        "linked_court_unique_alias": 3501,
+        "linked_global_unique_alias": 0,
+        "ambiguous_court": 0,
+        "ambiguous_global": 0,
+        "unlinked": 3946,
+        "n_fjc_judges": 4074
+      },
+      "mention_hygiene": {
+        "keep": 11402,
+        "same_ucid_only": 142,
+        "quarantine": 0
+      },
+      "quarantined_mentions": 0
+    },
+    "ucid_anchor": {
+      "short_mentions": 2,
+      "attached": 2,
+      "abstained_no_anchor": 0,
+      "abstained_ambiguous": 0
+    },
+    "tier1_blocks": 3705,
+    "tier2": {
+      "auto_merges": 30,
+      "ambiguous": 6,
+      "blocked_by_barrier": 11,
+      "transfer_blocks": 0,
+      "name_gate": 59,
+      "candidate_pairs": 113,
+      "embedding_backend": "ollama+faiss"
+    },
+    "tier3": {
+      "llm_calls": 4,
+      "cache_hits": 6,
+      "merges": 10,
+      "no_match": 0,
+      "uncertain": 0,
+      "errors": 0,
+      "ambiguous_pairs_in": 12,
+      "pairs_skipped_already_merged": 2,
+      "pairs_skipped_budget": 0,
+      "pairs_skipped_not_same_block": 0,
+      "model": "qwen2.5:7b",
+      "endpoint": "http://127.0.0.1:11434",
+      "uncertain_model_said": 0,
+      "uncertain_threshold_converted": 0,
+      "uncertain_barrier_abstain": 0,
+      "uncertain_other": 0,
+      "barrier_llm_overrides": 10,
+      "tier3_errors_logged": 0,
+      "name_gate": 0,
+      "prompt_hash": "b89bd2eac09c5622e96f8da5f2bf7c9ba6ab44c286dd9c2d5e6f235da25faa80",
+      "status": "OK",
+      "adjudicated_pairs": 10,
+      "accounted_pairs": 12,
+      "unaccounted_pairs": 0,
+      "max_calls": 1731,
+      "abstain_confidence_below": 60,
+      "barrier_llm_min_confidence": 80,
+      "pct_ambiguous_pairs_adjudicated": 83.33,
+      "pct_ambiguous_pairs_accounted": 100.0,
+      "llm_calls_per_mention": 0.0003,
+      "llm_mention_fraction": 0.0003,
+      "avg_sec_per_llm_call": 8.382,
+      "tier2_candidate_pairs": 113,
+      "pct_candidate_pairs_adjudicated": 8.85
+    },
+    "decisions_logged": 10710,
+    "elapsed_sec": 89.71,
+    "llm_mention_fraction": 0.0003,
+    "mention_hygiene": {
+      "keep": 11402,
+      "same_ucid_only": 142,
+      "quarantine": 0
+    }
+  },
+  "n_entities": 896,
+  "cr_mentions": 4252,
+  "cv_mentions": 7292,
+  "env": {
+    "TIER_V3_OUTPUT_DIR": "/Users/nikhilgoudyeminedi/Desktop/SCALES/nikhil_test/Tier_V3/data/runs/judges_pilot_recall_fix",
+    "TIER_V3_DATA_DIR": null,
+    "TIER_V3_JSON_DIR": "/Users/nikhilgoudyeminedi/Desktop/SCALES/nikhil_test/Tier_V3/data/json/pilot_1000",
+    "OLLAMA_HOST": "http://127.0.0.1:11434",
+    "TIER_V3_LLM_MODEL": "qwen2.5:7b"
+  },
+  "blockers": {
+    "fjc_csv_missing": false,
+    "gold_jel_sel_missing": true,
+    "tier2_backend": "see config"
+  }
+}

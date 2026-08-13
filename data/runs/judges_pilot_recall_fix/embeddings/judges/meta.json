@@ -1,0 +1,7 @@
+{
+  "model": "nomic-embed-text",
+  "backend": "ollama+faiss",
+  "n": 11544,
+  "n_unique": 2322,
+  "dim": 768
+}

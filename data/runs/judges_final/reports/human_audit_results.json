@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "completed_at": "2026-08-12",
+  "source_file": "human_audit_packet_COMPLETED.md",
+  "methodology": "Independent-model review (Claude); owner co-sign recommended on flagged case",
+  "n_decisions": 150,
+  "verdicts": {
+    "correct": 149,
+    "wrong": 1,
+    "cant_tell": 0,
+    "accuracy_pct": 99.3
+  },
+  "strata": {
+    "T3_MATCH_barrier_overruled": {"audited": 7, "wrong": 0},
+    "T3_MATCH_other": {"audited": 19, "wrong": 0},
+    "NO_MATCH": {"audited": 30, "wrong": 0},
+    "T2_AUTO_MERGE": {"audited": 20, "wrong": 1},
+    "RANDOM_TOPUP": {"audited": 74, "wrong": 0}
+  },
+  "wrong_decisions": [
+    {
+      "packet_index": 63,
+      "decision_id": "dec_00010603",
+      "stratum": "T2_AUTO_MERGE",
+      "confidence": 97,
+      "mention_a": "guillermo r garcia",
+      "mention_b": "marina garcia",
+      "ucid": "txsd;;5:16-cr-00022",
+      "root_cause": "NER truncation + name_compat gate miss on Tier2 auto-merge path",
+      "entity_impact": {
+        "polluted_entity": "ent_000042",
+        "polluted_entity_sjid": "SJ000042",
+        "polluted_name_variant": "marina garcia",
+        "correct_entity": "ent_000116",
+        "correct_entity_name": "marina garcia marmolejo",
+        "note": "Truncated marina garcia mention absorbed into Guillermo R. Garcia cluster; full Marmolejo mentions remain in separate entity SJ000116"
+      }
+    }
+  ],
+  "secondary_findings": [
+    "LLM rationale confabulation (2 Tier3 cases claimed FJC NID when None)",
+    "Residual NER span pollution (4 cases; 3 absorbed correctly, 1 caused false merge)",
+    "UNCERTAIN stratum empty (pool=0 in judges_final journal)"
+  ],
+  "judges_closure": "audit_labeled"
+}

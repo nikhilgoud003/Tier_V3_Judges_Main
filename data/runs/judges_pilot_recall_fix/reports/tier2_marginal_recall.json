@@ -1,0 +1,9 @@
+{
+  "note": "Pairs found by Tier2 similarity that Tier0 had not merged (same-block, sim>=min).",
+  "tier2_new_candidate_pairs": 113,
+  "tier2_auto_merges": 30,
+  "ambiguous_pairs": 12,
+  "embedding_backend": "ollama+faiss",
+  "marginal_recall_numerator": 113,
+  "definition": "numerator = |{(a,b) : same block, sim>=min, not already Tier0-merged}|"
+}
